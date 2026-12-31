@@ -10,6 +10,7 @@
 - [Objectives](#objectives)
 - [Features](#features)
 - [System Architecture](#system-architecture)
+- [System Block Diagram](#system-block-diagram)
 - [System Workflow](#system-workflow)
 - [Hardware and Software Requirements](#hardware-and-software-requirements)
 - [Pin Configuration](#pin-configuration)
