@@ -55,6 +55,13 @@ flowchart LR
     P <--> U[(users.txt)]
     P <--> T[(transactions.txt)]
 ```
+## System Block Diagram
+
+<p align="center">
+  <img src="documentation/block_diagram.png" alt="SecureBank Terminal Block Diagram" width="900">
+</p>
+
+---
 
 ## System Workflow
 
