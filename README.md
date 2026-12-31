@@ -58,8 +58,12 @@ flowchart LR
 ```
 ## System Block Diagram
 
-<img width="1774" height="887" alt="SecureBank RFID ATM System Diagram" src="https://github.com/user-attachments/assets/4a4cde07-369e-4a1b-9cd4-61a339fde78d" />
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4a4cde07-369e-4a1b-9cd4-61a339fde78d"
+       alt="SecureBank Terminal Block Diagram"
+       width="900"
+       height="450">
+</p>
 ---
 
 ## System Workflow
