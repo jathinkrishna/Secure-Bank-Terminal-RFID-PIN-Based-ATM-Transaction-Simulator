@@ -1,4 +1,4 @@
-# SecureBank ATM Terminal
+# SecureBank Terminal: RFID and PIN-Based ATM Transaction Simulator with PC Database Integration
 
 ![Embedded C](https://img.shields.io/badge/Embedded-C-00599C?style=flat-square) ![LPC2148](https://img.shields.io/badge/ARM7-LPC2148-0091BD?style=flat-square) ![Linux](https://img.shields.io/badge/OS-Linux-FCC624?style=flat-square) ![UART](https://img.shields.io/badge/Interface-UART-238636?style=flat-square)
 
